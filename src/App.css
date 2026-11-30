@@ -1,0 +1,34 @@
+main {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  text-align: left;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+ul {
+  padding-left: 24px;
+}
+
+li {
+  padding: 12px 0;
+}
+
+a {
+  color: #287a55;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #185035;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
